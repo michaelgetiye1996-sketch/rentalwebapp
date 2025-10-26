@@ -1,0 +1,11 @@
+/* Hide the small remove/delete button shown on image previews.
+   This does not remove the Delete button on the apartment cards.
+   Add this to your existing public/styles.css (or your main stylesheet).
+*/
+
+.preview-image .remove-image,
+.preview-image button.remove-image {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
